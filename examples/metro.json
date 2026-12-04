@@ -1,0 +1,22 @@
+{
+  "note": "Fictional city. Distances are illustrative.",
+  "link": {"eta_det": 0.1, "rep_rate_hz": 1e9},
+  "nodes": [
+    {"name": "bank-hq"}, {"name": "datacentre"}, {"name": "exchange"}, {"name": "ministry"},
+    {"name": "relay-central", "trusted": true}, {"name": "relay-north", "trusted": true}, {"name": "port-office"}
+  ],
+  "spans": [
+    {"a": "bank-hq", "b": "relay-central", "km": 6},
+    {"a": "datacentre", "b": "relay-central", "km": 18},
+    {"a": "exchange", "b": "relay-central", "km": 4},
+    {"a": "ministry", "b": "relay-north", "km": 9},
+    {"a": "relay-central", "b": "relay-north", "km": 35},
+    {"a": "port-office", "b": "relay-north", "km": 240}
+  ],
+  "demands": [
+    {"a": "bank-hq", "b": "datacentre", "bps": 50000},
+    {"a": "exchange", "b": "datacentre", "bps": 20000},
+    {"a": "bank-hq", "b": "ministry", "bps": 10000},
+    {"a": "port-office", "b": "bank-hq", "bps": 1000}
+  ]
+}
