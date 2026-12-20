@@ -4,7 +4,7 @@ from . import __version__
 from .network import Net
 
 
-def fmt(bps):
+def fmt(bps) -> str:
     for u, f in (("Mbps", 1e6), ("kbps", 1e3)):
         if bps >= f:
             return f"{bps / f:.1f} {u}"
