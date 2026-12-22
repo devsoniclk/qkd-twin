@@ -16,3 +16,6 @@ qkd-twin = "qkd_twin.cli:main"
 
 [tool.setuptools]
 packages = ["qkd_twin"]
+
+[tool.setuptools.package-data]
+qkd_twin = ["py.typed"]
